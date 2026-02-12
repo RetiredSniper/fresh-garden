@@ -1,0 +1,80 @@
+.catalog-container {
+  background: linear-gradient(#fbdca2, #beffcd, #fdb5d9, #fbcfaf, #e0f8b0);
+  width: 100%;
+  min-height: calc(100vh - 60px);
+  margin: 0;
+  padding: 20px 10% 0 10%;
+  box-sizing: border-box;
+}
+
+.category-grid, .hits-grid, .product-list-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.category-card, .product-card {
+  border-width: 2px;
+  border-style: solid;
+  text-align: center;
+  border-radius: 12px;
+  background-color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover, .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.category-card { padding: 10px; width: 200px; }
+.subcategory-section .category-card { width: 200px; padding: 10px; }
+.hits-grid .product-card { width: 223.5px; padding: 10px; }
+.product-list-grid .product-card { width: 223.5px; padding: 15px; }
+
+.cat-img, .sub-img, .hit-img, .product-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 2px solid transparent;
+}
+
+.cat-img { height: 120px; }
+.sub-img, .hit-img { height: 100px; }
+.product-img { height: 150px; }
+
+.cat-1.category-card, .cat-1 .product-card { border-color: #ffa500; background-color: #fff9f0; }
+.cat-1 img { border-color: #ffa500; }
+
+.cat-2.category-card, .cat-2 .product-card { border-color: #28a745; background-color: #f4faf5; }
+.cat-2 img { border-color: #28a745; }
+
+.cat-3.category-card, .cat-3 .product-card { border-color: #d63384; background-color: #fdf5f8; }
+.cat-3 img { border-color: #d63384; }
+
+.cat-4.category-card, .cat-4 .product-card { border-color: #8b4513; background-color: #f9f4f1; }
+.cat-4 img { border-color: #8b4513; }
+
+.cat-5.category-card, .cat-5 .product-card { border-color: #6b8e23; background-color: #f8faf2; }
+.cat-5 img { border-color: #6b8e23; }
+
+.no-decor { text-decoration: none; color: inherit; }
+
+.btn-small {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.btn-view {
+  cursor: pointer;
+  padding: 8px 15px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+}

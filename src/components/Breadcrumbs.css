@@ -1,0 +1,26 @@
+.breadcrumbs {
+  padding: 10px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.breadcrumbs-link {
+  color: #007bff;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.breadcrumbs-link:hover {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+.breadcrumbs-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumbs-current {
+  font-weight: bold;
+  color: #333;
+}

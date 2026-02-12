@@ -1,0 +1,48 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+:root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+
+  --color-fruit: #ffa500;
+  --bg-fruit: #fff9f0;
+  
+  --color-veg: #28a745;
+  --bg-veg: #f4faf5;
+  
+  --color-berry: #d63384;
+  --bg-berry: #fdf5f8;
+  
+  --color-nut: #8b4513;
+  --bg-nut: #f9f4f1;
+  
+  --color-dried: #6b8e23;
+  --bg-dried: #f8faf2;
+}
+
+.cat-1 { border-color: var(--color-fruit) !important; background-color: var(--bg-fruit) !important; }
+.cat-1 img { border: 2px solid var(--color-fruit); }
+.cat-1 button { background-color: var(--color-fruit) !important; }
+
+.cat-2 { border-color: var(--color-veg) !important; background-color: var(--bg-veg) !important; }
+.cat-2 img { border: 2px solid var(--color-veg); }
+.cat-2 button { background-color: var(--color-veg) !important; }
+
+.cat-3 { border-color: var(--color-berry) !important; background-color: var(--bg-berry) !important; }
+.cat-3 img { border: 2px solid var(--color-berry); }
+.cat-3 button { background-color: var(--color-berry) !important; }
+
+.cat-4 { border-color: var(--color-nut) !important; background-color: var(--bg-nut) !important; }
+.cat-4 img { border: 2px solid var(--color-nut); }
+.cat-4 button { background-color: var(--color-nut) !important; }
+
+.cat-5 { border-color: var(--color-dried) !important; background-color: var(--bg-dried) !important; }
+.cat-5 img { border: 2px solid var(--color-dried); }
+.cat-5 button { background-color: var(--color-dried) !important; }
